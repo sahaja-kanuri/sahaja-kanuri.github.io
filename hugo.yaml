@@ -16,7 +16,7 @@ pagination:
     pagerSize: 5
 
 permalinks:
-    post: /p/:slug/
+    post: /articles/:slug/
     page: /:slug/
 
 params:
